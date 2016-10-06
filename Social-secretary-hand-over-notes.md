@@ -9,8 +9,8 @@
 * (tool: Wix shoutouts http://www.wix.com/)
 * Weekly shoutouts keep people aware of what the society is doing. Obvious, I know, but in 2015/2016 we weren't even sending out regular emails.
 * Currently Wix shootouts are used, but Mailchimp is a good alternative as Wix shoutouts require payments of £3 a month.
-* The mailing list is on Wix, under the contacts section of the current website. There are also mailing lists on our gmail account. These were fragmented because gmail has strict anti spam regulations hence the difficulty in sending out regular emails in 2015/2016 
-* Ideally shoutouts should be prepared by Friday and shown to the committee for any corrections that need to be made, then sent out on Sunday morning. 
+* The mailing list is on Wix, under the contacts section of the current website. There are also mailing lists on our gmail account. These were fragmented because gmail has strict anti spam regulations hence the difficulty in sending out regular emails in 2015/2016. 
+* Ideally shoutouts should be prepared by Friday and shown to the committee for any corrections that need to be made, then sent out on Sunday morning. The whole process takes 10 - 20 minutes.
 * It is important NOT TO SPAM people's inboxes with multiple shoutouts that could have been put into one shoutout.
 (We currently mail every one on our mailing list. I'll leave it to you to decide if or when to begin mailing only paid society members)
 
