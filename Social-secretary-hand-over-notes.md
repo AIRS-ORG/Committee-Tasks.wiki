@@ -27,6 +27,8 @@ One plan I recently started working on is to get all our members on the Facebook
 
 
 ##Other social media accounts.
++ Our google drive contains most of our documents.
+
 These accounts are not being maintained.
 * Google+
 * Youtube
