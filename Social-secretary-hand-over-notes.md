@@ -6,7 +6,7 @@
 * Committee members should then be followed up on when deadlines related to these emails are approaching. Such deadlines could be a meeting that was planned or a sign up deadline for an event that was agreed to.
 
 ##Sending out weekly 'Your society this week' shoutouts on Sundays + follow up reminder emails on the day of events.
-* (tool: Wix shoutouts)
+* (tool: Wix shoutouts http://www.wix.com/)
 * Weekly shoutouts keep people aware of what the society is doing. Obvious, I know, but in 2015/2016 we weren't even sending out regular emails.
 * Currently Wix shootouts are used, but Mailchimp is a good alternative as Wix shoutouts require payments of £3 a month.
 * The mailing list is on Wix, under the contacts section of the current website. There are also mailing lists on our gmail account. These were fragmented because gmail has strict anti spam regulations hence the difficulty in sending out regular emails in 2015/2016 
