@@ -1,12 +1,12 @@
 # Roles needing a hand over
 ## Daily inbox check for important emails 
-(inbox: qmrobosoc@gmail.com)
-*Most emails need to be replied ideally within 8 hours of receiving them. A simple thank you for your email can suffice to let the sender know their email has been noted.
-*After this, committee members need to be informed of important emails. CC'ing relevant committee members in your reply and posting a notification message to the committee should be all that's needed.
-*Committee members should then be followed up on when deadlines related to these emails are approaching. Such deadlines could be a meeting that was planned or a sign up deadline for an event that was agreed to.
+* (inbox: qmrobosoc@gmail.com)
+* Most emails need to be replied ideally within 8 hours of receiving them. A simple thank you for your email can suffice to let the sender know their email has been noted.
+* After this, committee members need to be informed of important emails. CC'ing relevant committee members in your reply and posting a notification message to the committee should be all that's needed.
+* Committee members should then be followed up on when deadlines related to these emails are approaching. Such deadlines could be a meeting that was planned or a sign up deadline for an event that was agreed to.
 
 ##Sending out weekly 'Your society this week' shoutouts on Sundays + follow up reminder emails on the day of events.
-(tool: Wix shoutouts)
+* (tool: Wix shoutouts)
 * Weekly shoutouts keep people aware of what the society is doing. Obvious, I know, but in 2015/2016 we weren't even sending out regular emails.
 * Currently Wix shootouts are used, but Mailchimp is a good alternative as Wix shoutouts require payments of £3 a month.
 * The mailing list is on Wix, under the contacts section of the current website. There are also mailing lists on our gmail account. These were fragmented because gmail has strict anti spam regulations hence the difficulty in sending out regular emails in 2015/2016 
@@ -15,8 +15,8 @@
 (We currently mail every one on our mailing list. I'll leave it to you to decide if or when to begin mailing only paid society members)
 
 ##Posting updates to our Facebook pages and accepting people to our Facebook group
-Group: https://www.facebook.com/groups/1464995387126711/
-Page: https://www.facebook.com/QueenMaryAIRS/
+* Group: https://www.facebook.com/groups/1464995387126711/
+* Page: https://www.facebook.com/QueenMaryAIRS/
 * Currently we put pictures of most events on our Facebook page, and post information on there as well.
 * Barry also regularly posts content on our page to let people know it is being maintained.
 
