@@ -20,9 +20,10 @@
 * Currently we put pictures of most events on our Facebook page, and post information on there as well.
 * Barry also regularly posts content on our page to let people know it is being maintained.
 
-** I believe it's really up to you to come up with a social media strategy that keeps people well informed of the society and attracts people to it. 
-** I also feel it is your job to be constantly thinking of how to engage members. It takes very little to loose someone's interest so this is quite an important task in my opinion.
-One plan I recently started working on was getting all our members on the Facebook group because it's much easier to communicate in a group than it is to do so on a page.
++ I believe it's really up to you to come up with a social media strategy that keeps people well informed of the society and attracts people to it. 
+One plan I recently started working on is to get all our members on the Facebook group because it's much easier to communicate in a group than it is to do so on a page. I held off on this because it'll be up to you now to decide these things.
++I also feel it is your job to constantly think of how to engage members. It takes very little to loose peoples' interest so this is quite an important task in my opinion.
+
 
 ##Other social media accounts.
 These accounts are not being maintained.
