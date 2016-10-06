@@ -25,9 +25,9 @@ One plan I recently started working on was getting all our members on the Facebo
 
 ##Other social media accounts.
 These accounts are not being maintained.
-Google+
-Youtube
-Twitter (https://twitter.com/qmaisoc)
+* Google+
+* Youtube
+* Twitter (https://twitter.com/qmaisoc)
 
 While this is partially maintained: 
-Our qmsu website (https://www.qmsu.org/groups/10502/)
+* Our qmsu website (https://www.qmsu.org/groups/10502/)
