@@ -14,11 +14,12 @@
 * It is important NOT TO SPAM people's inboxes with multiple shoutouts that could have been put into one shoutout.
 * (We currently mail every one on our mailing list. I'll leave it to you to decide if or when to begin mailing only paid society members)
 
-##Posting updates to our Facebook pages and accepting people to our Facebook group
+##Posting updates to our Facebook pages, accepting people to our Facebook group, and responding to messages.
 * Group: https://www.facebook.com/groups/1464995387126711/
 * Page: https://www.facebook.com/QueenMaryAIRS/
 * Currently we put pictures of most events on our Facebook page, and post information on there as well.
 * Barry also regularly posts content on our page to let people know it is being maintained.
+* It's important to respond to messages asap, like Rob has been doing.
 
 + I believe it's really up to you to come up with a social media strategy that keeps people well informed of the society and attracts people to it. 
 One plan I recently started working on is to get all our members on the Facebook group because it's much easier to communicate in a group than it is to do so on a page. I held off on this because it'll be up to you now to decide these things.
